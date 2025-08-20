@@ -1,0 +1,93 @@
+{
+    "aventureiros": [
+        {
+            "forca": 24,
+            "defesa": 17,
+            "vida_max": 97,
+            "vida": 84,
+            "posicao": [
+                0,
+                2
+            ],
+            "char": "@",
+            "nome": "",
+            "nivel": 1,
+            "xp": 1,
+            "turnos_veneno": 0,
+            "primeiro_movimento": false,
+            "status": " Pisou numa armadilha e levou 13 de dano!",
+            "fim_jogo": null,
+            "classe": "Guerreiro"
+        },
+        {
+            "forca": 22,
+            "defesa": 16,
+            "vida_max": 112,
+            "vida": 112,
+            "posicao": [
+                9,
+                4
+            ],
+            "char": "#",
+            "nome": "",
+            "nivel": 2,
+            "xp": 0,
+            "turnos_veneno": 0,
+            "primeiro_movimento": false,
+            "status": "Aranha foi derrotado!",
+            "fim_jogo": null,
+            "classe": "Guerreiro"
+        }
+    ],
+    "tesouro": {
+        "posicao": [
+            8,
+            0
+        ]
+    },
+    "obstaculos": [
+        {
+            "posicao": [
+                5,
+                9
+            ]
+        },
+        {
+            "posicao": [
+                1,
+                7
+            ]
+        },
+        {
+            "posicao": [
+                8,
+                8
+            ]
+        },
+        {
+            "posicao": [
+                4,
+                3
+            ]
+        },
+        {
+            "posicao": [
+                7,
+                7
+            ]
+        }
+    ],
+    "relogio": {
+        "inicio": 1717968628.1184516,
+        "atual": 1717968742.4040945
+    },
+    "pocao": {
+        "posicao": [
+            0,
+            6
+        ]
+    },
+    "contador": {
+        "rodadas": 11
+    }
+}
